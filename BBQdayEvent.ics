@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Event Generator//Event Generator//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1786534947072@dayschedule.com
+DTSTAMP:20260812T124227Z
+DTSTART;TZID=Europe/London:20260831T120000
+DTEND;TZID=Europe/London:20260831T160000
+SUMMARY:Camberley Cricket Club BBQ Day — Monday 31 August (Bank Holiday)
+DESCRIPTION:Join us at the club from 12:00–16:00 for a relaxed community BBQ — food, drinks, and great company for members, families, and friends. Everyone’s welcome; please register your interest and add the event to your calendar so we know you’re coming.
+LOCATION:Upper Verran Rd, Camberley GU15 2JL
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#486a59">
+  <meta name="description" content="Event details for our local cricket club.">
+  <title>BBQ Day | Camberley Cricket Club</title>
+  <style>
+    :root { --green:#486a59; --green-deep:#274535; --yellow:#fed300; --cream:#f8f5ec; --ink:#183126; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--cream); font-family:Arial, Helvetica, sans-serif; line-height:1.5; }
+    .hero { min-height:520px; padding:24px clamp(20px,5vw,72px) 76px; color:white; background:linear-gradient(120deg,rgba(24,49,38,.92),rgba(72,106,89,.84)),url('ccclogo.jpg') center/cover; position:relative; overflow:hidden; }
+    .hero::after { content:""; width:520px; height:520px; border:54px solid rgba(254,211,0,.9); border-radius:50%; position:absolute; right:-250px; bottom:-330px; }
+    .nav, .intro, .content { max-width:1080px; margin:auto; position:relative; z-index:1; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .brand { display:flex; align-items:center; gap:10px; font-size:.78rem; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+    .brand-mark { width:34px; height:34px; display:grid; place-items:center; border:2px solid var(--yellow); color:var(--yellow); font-family:Georgia,serif; font-size:1.4rem; }
+    .brand-logo { width:120px; height:auto; display:block; }
+    .nav a { color:white; font-weight:700; text-decoration:none; }
+    .intro { padding-top:92px; max-width:1080px; }
+    .eyebrow { margin:0 0 12px; color:var(--yellow); font-size:.8rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+    h1 { max-width:700px; margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:clamp(3rem,8vw,6.6rem); line-height:.96; letter-spacing:-.055em; }
+    .lead { max-width:570px; font-size:clamp(1.08rem,2vw,1.3rem); margin:26px 0 0; }
+    .content { padding:0 clamp(20px,5vw,72px) 64px; }
+    .event-card { margin-top:-42px; position:relative; z-index:2; padding:clamp(24px,4vw,42px); background:white; box-shadow:0 18px 42px rgba(24,49,38,.14); display:grid; grid-template-columns:repeat(3,1fr); gap:26px; border-top:7px solid var(--yellow); }
+    .detail { display:flex; gap:13px; }
+    .icon { flex:none; width:38px; height:38px; display:grid; place-items:center; border-radius:50%; background:var(--green); color:var(--yellow); font-weight:bold; }
+    .detail h2 { margin:0 0 3px; color:var(--green); font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; }
+    .detail p { margin:0; font-size:1.05rem; font-weight:700; }
+    .section { padding:68px 0 8px; display:grid; grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr); gap:54px; align-items:start; }
+    h3 { margin:0 0 15px; color:var(--green-deep); font-family:Georgia,serif; font-size:clamp(2rem,4vw,3.2rem); line-height:1.02; }
+    .section p { max-width:650px; font-size:1.1rem; }
+    .actions { display:grid; gap:12px; }
+    .button { min-height:56px; padding:14px 18px; display:flex; align-items:center; justify-content:space-between; gap:12px; background:var(--green); border:2px solid var(--green); color:white; font-size:1rem; font-weight:800; text-decoration:none; transition:.18s ease; }
+    .button:hover, .button:focus-visible { background:var(--green-deep); transform:translateY(-2px); }
+    .button.secondary { background:var(--yellow); border-color:var(--yellow); color:var(--green-deep); }
+    .button.secondary:hover, .button.secondary:focus-visible { background:#ffe05a; }
+    .calendar { padding:42px; margin-top:56px; background:var(--green); color:white; }
+    .calendar h3 { color:white; }
+    .calendar p { color:#e9f0eb; }
+    .calendar-options { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .calendar-options a, .calendar-options button { appearance:none; cursor:pointer; padding:12px 16px; border:1px solid rgba(255,255,255,.45); color:white; background:transparent; font:inherit; font-weight:700; text-decoration:none; }
+    .calendar-options a:hover, .calendar-options button:hover { color:var(--green-deep); background:var(--yellow); border-color:var(--yellow); }
+    footer { margin-top:62px; padding:28px 20px; background:var(--green-deep); color:#d8e3db; text-align:center; font-size:.9rem; }
+    @media (max-width:720px) { .hero{min-height:530px;padding-bottom:58px}.intro{padding-top:70px}.event-card,.section{grid-template-columns:1fr}.section{gap:28px;padding-top:54px}.calendar{padding:28px 24px}.nav a{font-size:.9rem} }
+  </style>
+</head>
+
+<body>
+  <header class="hero">
+    <nav class="nav" aria-label="Primary navigation">
+      <div class="brand">
+        <img class="brand-logo" src="ccclogo.jpg" alt="Camberley Cricket Club logo">
+      </div>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSce9kBEZiGK0t_khfEhc0YgXy7JMYp2pQ8hTrJFoNtGJdLOOg/viewform?usp=header">Register interest</a>
+    </nav>
+
+    <div class="intro">
+      <p class="eyebrow">You’re invited</p>
+      <h1>Camberley Cricket Club BBQ Day</h1>
+      <p class="lead">A warm welcome, great company and a brilliant day at the club. Everyone is welcome.</p>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="event-card" aria-label="Event details">
+      <div class="detail"><span class="icon" aria-hidden="true">▣</span><div><h2>Date</h2><p>Monday, 31 August 2026</p></div></div>
+      <div class="detail"><span class="icon" aria-hidden="true">◷</span><div><h2>Time</h2><p>12:00 – 16:00</p></div></div>
+      <div class="detail"><span class="icon" aria-hidden="true">⌖</span><div><h2>Venue</h2><p>Camberley Cricket Club Sports Bar</p></div></div>
+    </section>
+
+    <section class="section">
+      <div>
+        <p class="eyebrow">At the club</p>
+        <h3>Come and join us.</h3>
+        <p>Join us at the club from 12:00–16:00 for a relaxed community BBQ — food, drinks, and great company for members, families, and friends. Everyone’s welcome; please register your interest and add the event to your calendar so we know you’re coming.
+</p>
+      </div>
+      <div class="actions" id="register">
+        <!-- Replace the # in the next two links with your location and registration-form URLs. -->
+        <a class="button" href="https://maps.app.goo.gl/JFiAG9We8TuXhaZi8" aria-label="Open the club location in Google Maps">Find the club <span aria-hidden="true">→</span></a>
+        <a class="button secondary" href="https://docs.google.com/forms/d/e/1FAIpQLSce9kBEZiGK0t_khfEhc0YgXy7JMYp2pQ8hTrJFoNtGJdLOOg/viewform?usp=header" aria-label="Register your interest">Register your interest <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="calendar" aria-labelledby="calendar-title">
+      <p class="eyebrow">Save the date</p>
+      <h3 id="calendar-title">Add it to your calendar</h3>
+      <p>Choose the calendar you use and we’ll help you keep the date free.</p>
+      <div class="calendar-options">
+        <a id="google-calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Your+Event+Title&amp;dates=20270101T120000%2F20270101T160000&amp;location=Your+Cricket+Club&amp;details=Join+us+at+Your+Cricket+Club+for+Your+Event+Title." target="_blank" rel="noopener">Google Calendar</a>
+        <button type="button" data-download-calendar="BBQdayEvent.ics">Apple Calendar</button>
+        <button type="button" data-download-calendar="BBQdayEvent.ics">Outlook</button>
+      </div>
+    </section>
+  </main>
+  <footer>© Camberley Cricket Club · We look forward to seeing you there.</footer>
+
+  <script>
+    // Edit these five values once the event is confirmed. The calendar buttons update automatically.
+    const eventDetails = {
+      title: 'CCC BBQ Day',
+      start: '20260831T120000', // YYYYMMDDTHHMMSS (local time)
+      end: '20260831T160000',
+      location: 'Camberley Cricket Club, Upper Verran Rd, Camberley GU15 2JL',
+      description: 'Join us at Camberley Cricket Club for our BBQ Day.'
+    };
+    const google = new URL('https://calendar.google.com/calendar/render');
+    google.search = new URLSearchParams({ action:'TEMPLATE', text:eventDetails.title, dates:`${eventDetails.start}/${eventDetails.end}`, location:eventDetails.location, details:eventDetails.description });
+    document.querySelector('#google-calendar').href = google;
+    document.querySelectorAll('[data-download-calendar]').forEach(button => button.addEventListener('click', () => {
+      const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Your Cricket Club//Event//EN','BEGIN:VEVENT',`UID:${Date.now()}@yourcricketclub`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}`,`DTSTART:${eventDetails.start}`,`DTEND:${eventDetails.end}`,`SUMMARY:${eventDetails.title}`,`LOCATION:${eventDetails.location}`,`DESCRIPTION:${eventDetails.description}`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+      const link = Object.assign(document.createElement('a'), { href:URL.createObjectURL(new Blob([ics], {type:'text/calendar'})), download:'cricket-club-event.ics' });
+      link.click(); URL.revokeObjectURL(link.href);
+    }));
+  </script>
+
+
+</body></html>
